@@ -38,7 +38,7 @@ gantt
 
 ## Notas
 
-- Las fechas de **inicio** de las tareas hechas son las del plan inicial y todas terminan como tarde el 12/12; si tenéis las fechas reales, conviene corregirlas.
-- El desarrollo del prototipo está **comprimido** a 3 días (el PERT estimaba 14) para llegar a la exposición. Por eso será una versión básica.
+- Las fechas de **inicio** de las tareas hechas son las del plan inicial y todas terminan o están pendientes tal y como se visualiza.
+- El desarrollo del prototipo está **comprimido** a 3-4 días (el PERT estimaba 14) para llegar a la exposición. Por eso será una versión básica pero funcional y navegable.
 - La presentación se prepara cuando el prototipo esté hecho, así que depende directamente de él.
 - Los calendarios cuentan días naturales, incluidos fines de semana.
