@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263b2d">
+  <meta name="description" content="Moda Circular BCN: da una segunda vida a tu ropa en Gràcia.">
+  <title>Moda Circular BCN | Dale otra vida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Moda Circular BCN, inicio">
+      <span class="brand-mark">↻</span>
+      <span>moda circular <b>BCN</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#catalogo" class="nav-link">Catálogo</a>
+      <a href="#registrar" class="nav-link">Compartir prenda</a>
+      <a href="#puntos" class="nav-link">Puntos de intercambio</a>
+    </nav>
+    <a class="header-cta" href="#registrar">+ Añadir prenda</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Moda con una segunda vida</span>
+        <h1>Tu armario tiene<br>muchas <em>historias</em><br>por compartir.</h1>
+        <p class="hero-lead">Intercambia, dona o repara ropa en tu barrio. Pequeños gestos para consumir de otra manera y dar más vida a lo que ya existe.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalogo">Explorar prendas <span>↗</span></a>
+          <a class="text-link" href="#como-funciona">Cómo funciona <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="avatar-stack"><i>✳</i><i>↻</i><i>♡</i></span><span>Una iniciativa de barrio para un futuro más circular.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de ropa">
+        <div class="art-sun"></div>
+        <div class="art-tag">RE-<br>WEAR</div>
+        <div class="hanger hanger-one"></div>
+        <div class="shirt shirt-one"><span></span></div>
+        <div class="shirt shirt-two"><span></span></div>
+        <div class="art-sticker">WEAR<br>AGAIN <b>✳</b></div>
+        <div class="art-caption">Menos comprar.<br>Más compartir.</div>
+      </div>
+    </section>
+
+    <section class="stats-band">
+      <div class="stat"><strong id="availableCount">0</strong><span>prendas disponibles</span></div>
+      <div class="stat"><strong id="totalCount">0</strong><span>prendas compartidas</span></div>
+      <div class="stat stat-message"><span class="stat-leaf">✳</span><span>La ropa que ya existe<br>es el recurso más sostenible.</span></div>
+    </section>
+
+    <section class="section-wrap how-section" id="como-funciona">
+      <div class="section-heading">
+        <div><span class="eyebrow">Fácil, local y circular</span><h2>Dar una segunda vida<br>es así de sencillo.</h2></div>
+        <p>Tres pasos para que una prenda siga en movimiento y encuentre a alguien que la vuelva a disfrutar.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">♧</div><h3>Comparte</h3><p>Registra una prenda que ya no utilizas. Indica su talla, estado y qué te gustaría hacer con ella.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">⌕</div><h3>Descubre</h3><p>Explora el catálogo y utiliza los filtros para encontrar algo que encaje contigo.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Conecta</h3><p>Reserva la prenda y consulta los puntos de intercambio para informarte de las actividades.</p></article>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-wrap">
+        <div class="section-heading catalog-heading">
+          <div><span class="eyebrow">El armario compartido</span><h2>Prendas con otra<br><em>vida por delante.</em></h2></div>
+          <a class="text-link" href="#registrar">¿Tienes algo para compartir? <span>↗</span></a>
+        </div>
+        <div class="catalog-toolbar">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar una prenda..." aria-label="Buscar una prenda"></label>
+          <div class="filters">
+            <select id="sizeFilter" aria-label="Filtrar por talla"><option value="">Todas las tallas</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>Única</option></select>
+            <select id="conditionFilter" aria-label="Filtrar por estado"><option value="">Cualquier estado</option><option>Como nueva</option><option>Buen estado</option><option>Necesita arreglo</option></select>
+            <select id="typeFilter" aria-label="Filtrar por tipo"><option value="">Todos los tipos</option><option>Intercambio</option><option>Donación</option><option>Reparación</option></select>
+          </div>
+        </div>
+        <div class="catalog-meta"><span id="resultsLabel">Cargando prendas...</span><button class="clear-filters" id="clearFilters">Limpiar filtros ↺</button></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No encontramos prendas</h3><p>Prueba a cambiar los filtros o registra una nueva prenda.</p><button class="button button-dark" onclick="location.hash='#registrar'">Añadir una prenda</button></div>
+      </div>
+    </section>
+
+    <section class="register-section section-wrap" id="registrar">
+      <div class="register-intro">
+        <span class="eyebrow">Tu ropa puede seguir circulando</span>
+        <h2>¿Qué tienes<br>para <em>compartir?</em></h2>
+        <p>Registrar una prenda solo te llevará un minuto. Completa los datos y aparecerá en el armario compartido.</p>
+        <div class="register-tip"><span>✳</span><p><b>Un pequeño gesto cuenta.</b><br>Alargar la vida de la ropa ayuda a reducir residuos y aprovechar mejor los recursos.</p></div>
+      </div>
+      <form class="register-form" id="itemForm">
+        <div class="form-top"><span>01 / NUEVA PRENDA</span><span class="form-spark">✳</span></div>
+        <h3>Cuéntanos sobre ella</h3>
+        <label class="field-label" for="itemName">Nombre de la prenda</label>
+        <input id="itemName" name="name" type="text" maxlength="50" placeholder="Ej. Camisa de lino" required>
+        <div class="form-row">
+          <div><label class="field-label" for="itemSize">Talla</label><select id="itemSize" name="size" required><option value="">Selecciona</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>Única</option></select></div>
+          <div><label class="field-label" for="itemCondition">Estado</label><select id="itemCondition" name="condition" required><option value="">Selecciona</option><option>Como nueva</option><option>Buen estado</option><option>Necesita arreglo</option></select></div>
+        </div>
+        <label class="field-label" for="itemType">¿Qué te gustaría hacer?</label>
+        <select id="itemType" name="type" required><option value="">Selecciona una opción</option><option>Intercambio</option><option>Donación</option><option>Reparación</option></select>
+        <button class="button button-dark submit-button" type="submit">Publicar prenda <span>↗</span></button>
+        <p class="form-privacy">No pedimos datos personales. Este prototipo guarda la información en este dispositivo.</p>
+        <div class="form-feedback hidden" id="formFeedback" role="status"></div>
+      </form>
+    </section>
+
+    <section class="points-section" id="puntos">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><span class="eyebrow">La circularidad empieza cerca</span><h2>Encuentra tu punto<br>en <em>Gràcia.</em></h2></div>
+          <p>Consulta los equipamientos de proximidad y comprueba si tienen actividades de intercambio programadas.</p>
+        </div>
+        <div class="points-notice"><span>i</span><p><b>Antes de acercarte:</b> consulta siempre las fechas, horarios y condiciones de cada actividad. La presencia de estos equipamientos en el listado no implica que colaboren con Moda Circular BCN.</p></div>
+        <div class="points-grid" id="pointsGrid"></div>
+        <p class="points-source-note">Los puntos mostrados son espacios de referencia para completar y verificar. Confirma la participación en campañas municipales y los datos actualizados antes de presentar el prototipo como directorio definitivo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">↻</span><span>moda circular <b>BCN</b></span></a><p>Un barrio, muchas prendas, infinitas segundas oportunidades.</p><a href="#inicio" class="back-top">Volver arriba ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 Moda Circular BCN · Prototipo académico</span><span>Hecho para circular, no para acumular.</span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
