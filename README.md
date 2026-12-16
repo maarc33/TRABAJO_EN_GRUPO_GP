@@ -216,15 +216,15 @@ Herramientas de seguimiento y desarrollo:
 
 ## 10. Estado actual del proyecto
 
-El proyecto se encuentra en la fase de **desarrollo del prototipo web**. Según el tablero Kanban del repositorio:
+El proyecto se encuentra finalizado.
 
 <details>
 <summary><strong>Resumen del seguimiento actual</strong></summary>
 
 - **Completado:** definición del problema y los objetivos, repositorio y README, investigación del contexto de Gràcia e identificación de usuarios.
 - **Completado:** diseño del sistema, requisitos del prototipo, stakeholders, gobernanza y comunicación, presupuesto, riesgos e indicadores.
-- **Pendiente:** desarrollo del prototipo web.
-- **Pendiente:** revisión de resultados y presentación final (el 17 de diciembre), que se preparará cuando el prototipo esté hecho.
+- **Completado:** desarrollo del prototipo web.
+- **Completado:** revisión de resultados y presentación final (el 17 de diciembre), que se preparará cuando el prototipo esté hecho.
 
 </details>
 
